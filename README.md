@@ -15,6 +15,8 @@ A notes API release needs a safe update strategy, recovery from a bad release, a
 
 ## Student setup (before timer)
 
+This lab's setup script creates a **Kubernetes 1.32.2** cluster. Before running it, check your client with `kubectl version --client`. Use **`kubectl` 1.32.x** if possible; **1.31.x** and **1.33.x** are also supported.
+
 Read [workstation prerequisites, ready checks and cleanup](SETUP.md), then run:
 
 ```bash
